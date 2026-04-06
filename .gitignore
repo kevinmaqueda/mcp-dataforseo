@@ -38,3 +38,19 @@ Thumbs.db
 # Environment variables
 .env
 .env.local
+
+# Security - Credential Protection
+*.pem
+*.key
+*.p12
+*.pfx
+service_account*.json
+client_secret*.json
+*-adminsdk-*.json
+credentials.json
+**/credentials/
+*-api-key.txt
+.env.*
+!.env.example
+token.json
+*.token
