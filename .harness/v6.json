@@ -1,0 +1,6 @@
+{
+  "version": 6,
+  "source": "/Users/kevin/Documents/Desarrollo y Codigos/neon-dev-harness/plugins/dev-harness-core",
+  "enforce": true,
+  "canonical_db": "/Users/kevin/Documents/Desarrollo y Codigos/mcp-dataforseo/.git/harness/harness.sqlite"
+}
